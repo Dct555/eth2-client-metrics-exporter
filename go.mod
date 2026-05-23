@@ -8,6 +8,6 @@ require (
 	github.com/prometheus/client_model v0.2.0
 	github.com/prometheus/common v0.29.0
 	github.com/shirou/gopsutil v3.21.5+incompatible
-	github.com/sirupsen/logrus v1.6.0
+	github.com/sirupsen/logrus v1.8.3
 	github.com/tklauser/go-sysconf v0.3.6 // indirect
 )
